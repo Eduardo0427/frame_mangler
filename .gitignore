@@ -1,0 +1,11 @@
+CMakeUserPresets.json
+build/
+out/
+.vs
+.vscode
+
+*.o
+*.a
+*.so
+*.dylib
+*.exe
